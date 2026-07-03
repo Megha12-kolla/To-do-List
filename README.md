@@ -56,4 +56,4 @@ WOW! Good Job! 🎉
 
 ## 👩‍💻 Author
 
-Created by Maggie as part of my Python learning journey.
+Created by Meghana Kolla as part of my Python learning journey.
